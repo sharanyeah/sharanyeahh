@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>sandbox · sharanya reddy</title>
+    <meta name="description" content="A draggable board of things i made, broke, loved — projects, photos, scraps from the past few years." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=heart2" />
+      <link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg?v=heart2" />
+      <link rel="apple-touch-icon" href="/favicon.svg?v=heart2" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="board-body" data-page="sandbox">
+    <nav class="nav nav-floating" data-nav></nav>
+
+    <main class="board-main">
+      <section class="board-viewport" data-board>
+        <div class="board-canvas" data-board-canvas>
+          <!-- cards rendered by JS -->
+        </div>
+
+        <button class="board-recenter" data-board-recenter type="button" aria-label="recenter the board">
+          <span class="board-recenter-icon" aria-hidden="true">⊙</span>
+          recenter
+        </button>
+      </section>
+    </main>
+
+    <!-- expand modal -->
+    <div class="board-modal" data-board-modal hidden>
+      <div class="board-modal-backdrop" data-board-modal-close></div>
+      <article class="board-modal-card">
+        <button class="board-modal-close" data-board-modal-close type="button" aria-label="close">×</button>
+        <div class="board-modal-art" data-modal-art></div>
+        <div class="board-modal-body">
+          <p class="board-modal-meta" data-modal-meta></p>
+          <h2 class="board-modal-title" data-modal-title></h2>
+          <p class="board-modal-desc" data-modal-desc></p>
+          <a class="board-modal-link" data-modal-link href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <span data-modal-link-label>visit</span>
+            <span class="board-modal-link-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <script type="module" src="/js/sandbox.js"></script>
+  </body>
+</html>
